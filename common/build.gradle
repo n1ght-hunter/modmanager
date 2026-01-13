@@ -1,0 +1,36 @@
+plugins {
+    id 'multiloader-common'
+    id 'net.neoforged.moddev'
+}
+
+neoForge {
+    neoFormVersion = neo_form_version
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+}
+
+dependencies {
+    // Gson for JSON parsing (bundled with Minecraft, but declare explicitly for compile)
+    compileOnly 'com.google.code.gson:gson:2.10.1'
+
+    compileOnly group: 'org.spongepowered', name: 'mixin', version: '0.8.5'
+}
+
+// Export configurations for loader subprojects
+configurations {
+    commonJava {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+    commonResources {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+}
+
+artifacts {
+    commonJava sourceSets.main.java.sourceDirectories.singleFile
+    commonResources sourceSets.main.resources.sourceDirectories.singleFile
+}

@@ -1,0 +1,54 @@
+{
+  "modmanager.screen.title": "Mod Manager",
+  "modmanager.screen.search.title": "Search Mods",
+  "modmanager.screen.install.title": "Install %s",
+
+  "modmanager.button.mods": "Mods",
+  "modmanager.button.mods.updates": "Mods [%d update%s]",
+  "modmanager.button.search": "Search",
+  "modmanager.button.back": "Back",
+  "modmanager.button.update": "Update",
+  "modmanager.button.update_all": "Update All (%d)",
+  "modmanager.button.install": "Install",
+  "modmanager.button.installed": "Installed",
+  "modmanager.button.cancel": "Cancel",
+  "modmanager.button.done": "Done",
+  "modmanager.button.view": "View",
+
+  "modmanager.source.modrinth": "Modrinth",
+  "modmanager.source.curseforge": "CurseForge",
+  "modmanager.source.local": "Local",
+
+  "modmanager.search.hint": "Search for mods...",
+  "modmanager.search.searching": "Searching...",
+  "modmanager.search.no_results": "No results. Try searching for a mod.",
+  "modmanager.search.error": "Search failed: %s",
+
+  "modmanager.install.loading": "Resolving dependencies...",
+  "modmanager.install.no_deps": "No additional dependencies required.",
+  "modmanager.install.required_deps": "Required dependencies:",
+  "modmanager.install.optional_deps": "Optional dependencies:",
+  "modmanager.install.already_installed": "(already installed)",
+  "modmanager.install.installing": "Installing...",
+  "modmanager.install.downloading": "Downloading %d/%d: %s",
+  "modmanager.install.complete": "Installation complete!",
+  "modmanager.install.restart_required": "Restart Minecraft to load new mods.",
+  "modmanager.install.error": "Error",
+  "modmanager.install.failed": "Failed to download %s: %s",
+
+  "modmanager.filter.hint": "Filter mods...",
+  "modmanager.mod_count": "%d mods installed",
+  "modmanager.updates_available": "%d updates available",
+
+  "modmanager.status.up_to_date": "Up to date",
+  "modmanager.status.update_available": "Update available",
+  "modmanager.status.disabled": "Disabled",
+  "modmanager.status.pending_update": "Restart required",
+
+  "modmanager.badge.automodpack": "[Automodpack]",
+  "modmanager.warning.automodpack": "This mod is managed by Automodpack and will be synced from the server. Changes may be overwritten when you connect to the server.",
+
+  "modmanager.details.by_author": "by %s",
+  "modmanager.details.downloads": "%s downloads",
+  "modmanager.details.from_source": "from %s"
+}
